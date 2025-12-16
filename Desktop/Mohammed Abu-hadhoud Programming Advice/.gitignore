@@ -1,0 +1,21 @@
+# تجاهل ملفات ومجلدات نظام Windows
+AppData/
+Contacts/
+Documents/
+Downloads/
+Favorites/
+OneDrive/
+Pictures/
+Saved Games/
+Videos/
+*.LOG*
+*.ini
+*.blf
+*.regtrans-ms
+
+# تجاهل إعدادات VSCode
+.vscode/
+
+# تجاهل ملفات النظام المخفية
+*.DS_Store
+*.tmp
